@@ -1,0 +1,58 @@
+<p>차단기 용량계산법의 기본 공식은 <b>전류(A) = 소비전력 합계(W) ÷ 전압 220V</b>입니다. 한 회로에서 함께 켜는 가전의 W를 더해 220으로 나누고, 그 값이 차단기 정격전류의 80% 안쪽이면 여유가 있다고 봅니다.</p>
+
+<div class="ih-tip">
+<p><b>먼저 알아둘 것</b> — 차단기가 자주 떨어진다고 더 큰 차단기로 바꾸면 안 됩니다. 차단기는 그 회로의 전선이 버틸 수 있는 전류에 맞춰 정해져 있어, 차단기만 키우면 전선이 먼저 뜨거워집니다.</p>
+</div>
+
+<figure class="ih-figure"><img src="https://raw.githubusercontent.com/tjddlr815/infohive-images/main/blogspot/breaker-capacity-calculation/breaker-capacity-calculation-3cd8b8.jpg" alt="레일에 달린 2극 차단기" loading="lazy"><figcaption>레일에 달린 2극 차단기</figcaption></figure>
+
+<div class="ih-toc"><p class="ih-label">목차</p><ol><li><a href="#s1">차단기 용량 계산은 어떻게 할까?</a></li><li><a href="#s2">주방 회로로 직접 계산해 보면?</a></li><li><a href="#s3">차단기 용량선정, 전선 굵기와 어떻게 맞출까?</a></li><li><a href="#s4">자주 묻는 질문</a></li><li><a href="#s5">정리하면</a></li></ol></div>
+
+<h2 id="s1">차단기 용량 계산은 어떻게 할까?</h2>
+<ol>
+<li><b>회로 확인</b>: 분전반에서 계산할 차단기에 어떤 방·콘센트가 연결돼 있는지 확인합니다.</li>
+<li><b>W 확인</b>: 그 회로에서 동시에 켤 수 있는 가전의 소비전력을 제품 뒷면 라벨이나 설명서에서 봅니다.</li>
+<li><b>합계 ÷ 220</b>: W를 모두 더해 220으로 나눕니다.</li>
+<li><b>80% 비교</b>: 결과가 차단기 정격전류 × 0.8 이하인지 봅니다. 20A 차단기면 16A, 30A면 24A가 기준선입니다.</li>
+</ol>
+
+<h2 id="s2">주방 회로로 직접 계산해 보면?</h2>
+<div class="ih-table"><table>
+<thead><tr><th>가전</th><th>소비전력(예)</th></tr></thead>
+<tbody>
+<tr><td>전자레인지</td><td>1,200W</td></tr>
+<tr><td>전기밥솥(취사 중)</td><td>1,000W</td></tr>
+<tr><td>전기포트</td><td>1,500W</td></tr>
+<tr><td><b>합계</b></td><td><b>3,700W</b></td></tr>
+</tbody>
+</table></div>
+<p>3,700W ÷ 220V ≈ <b>16.8A</b>입니다. 20A 차단기의 80%인 16A를 넘으니, 세 개를 한꺼번에 켜면 아슬아슬합니다. 전기포트 하나만 시간을 바꿔 써도 2,200W ÷ 220 = 10A로 여유가 생깁니다. 소비전력은 제품마다 다르니 꼭 내 제품 라벨 값으로 계산하세요.</p>
+
+<h2 id="s3">차단기 용량선정, 전선 굵기와 어떻게 맞출까?</h2>
+<div class="ih-table"><table>
+<thead><tr><th>전선 굵기(구리, 일반 배선)</th><th>보통 쓰는 차단기</th><th>주 용도</th></tr></thead>
+<tbody>
+<tr><td>1.5㎟</td><td>15A 안팎</td><td>전등 회로</td></tr>
+<tr><td>2.5㎟</td><td>20A</td><td>일반 콘센트 회로</td></tr>
+<tr><td>4㎟ 이상</td><td>30A 이상</td><td>에어컨·인덕션 전용 회로</td></tr>
+</tbody>
+</table></div>
+<p>위 표는 가정에서 흔히 쓰는 조합이고, 실제 허용 전류는 배선 방법과 길이에 따라 달라집니다. 인덕션·에어컨처럼 큰 가전은 전용 회로를 따로 두는 것이 원칙입니다.</p>
+
+<p>20A 차단기 하나로 몇 W까지 같이 쓸 수 있는지는 네이버 블로그에 따로 정리했습니다.</p>
+
+<p class="ih-related">📎 함께 보면 좋은 글(Info_Hive 네이버 블로그): <a href="https://blog.naver.com/info_hive/224511590804" target="_blank" rel="noopener">20A 차단기 용량, 몇 W까지 같이 써도 될까?</a></p>
+
+<p>계산해 보니 회로가 부족하다면 차단기 교체보다 회로를 나누는 공사가 맞습니다. 비용은 <a href="/entry/breaker-replacement-cost">누전차단기 교체 비용</a>과 <a href="/entry/electric-capacity-increase">전기 증설 절차와 비용</a>을 참고하세요.</p>
+
+<h2 id="s4">자주 묻는 질문</h2>
+<h3>Q. 차단기에 적힌 kA는 용량과 다른가요?</h3>
+<p>다릅니다. 20A, 30A 같은 값은 평소 흘려도 되는 정격전류이고, 2.5kA·5kA 같은 값은 합선처럼 큰 사고 전류를 끊을 수 있는 차단 용량입니다. 계산에 쓰는 것은 A 값입니다.</p>
+
+<h3>Q. 누전차단기의 30mA도 용량인가요?</h3>
+<p>30mA는 누전을 감지해 끊는 감도 전류입니다. 과전류 용량과는 별개로, 가정용 누전차단기는 보통 30mA 감도에 20A·30A 같은 정격전류가 함께 적혀 있습니다.</p>
+
+<h2 id="s5">정리하면</h2>
+<p>함께 켜는 가전의 W를 더해 220으로 나누고, 그 값이 차단기 정격전류의 80% 안쪽인지 보면 됩니다. 넘는다면 사용 시간을 나누거나 회로를 늘리고, 차단기만 키우는 것은 피하세요.</p>
+
+<div class="ih-source">근거: 한국전기설비규정(KEC) 과전류 보호장치·전선 허용전류 관련 조항, 배선용 차단기 제조사 기술 자료 (확인일 2026-12-13)<br>최종 수정일: 2026-12-13<p class="ih-credit">사진: <a href="https://commons.wikimedia.org/wiki/File:Circuit_breaker_2_pole_on_DIN_rail.JPG" rel="nofollow">Circuit breaker 2 pole on DIN rail</a> © Kae, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="nofollow">CC BY-SA 3.0</a>(문구 추가) (Wikimedia Commons)</p></div>
