@@ -1,0 +1,162 @@
+{
+ "earth-leakage-breaker-keeps-tripping": {
+  "rep": {
+   "3": [
+    "https://raw.githubusercontent.com/tjddlr815/infohive-images/0c274bbb1dff60b01e8edda9c8be9db0eef64ed6/own/ep783.jpg",
+    "누전차단기 앞면, 노란 버튼이 시험 버튼 (직접 촬영)"
+   ],
+   "1": [
+    "https://raw.githubusercontent.com/tjddlr815/infohive-images/0c274bbb1dff60b01e8edda9c8be9db0eef64ed6/own/ep748.jpg",
+    "회로마다 이름표를 붙인 분전반 차단기 (직접 촬영)"
+   ]
+  }
+ },
+ "electric-capacity-increase": {
+  "rep": {
+   "1": [
+    "https://raw.githubusercontent.com/tjddlr815/infohive-images/0c274bbb1dff60b01e8edda9c8be9db0eef64ed6/own/ep879.jpg",
+    "전력량계와 메인 차단기 (직접 촬영)"
+   ],
+   "2": [
+    "https://raw.githubusercontent.com/tjddlr815/infohive-images/0c274bbb1dff60b01e8edda9c8be9db0eef64ed6/own/ep341.jpg",
+    "세대별 전력량계를 모아 둔 계량기함 (직접 촬영)"
+   ],
+   "3": [
+    "https://raw.githubusercontent.com/tjddlr815/infohive-images/0c274bbb1dff60b01e8edda9c8be9db0eef64ed6/own/ep850.jpg",
+    "100A 배선용 차단기 (직접 촬영)"
+   ]
+  }
+ },
+ "grounding-types": {
+  "ins": [
+   [
+    "https://raw.githubusercontent.com/tjddlr815/infohive-images/0c274bbb1dff60b01e8edda9c8be9db0eef64ed6/own/ep628.jpg",
+    "접지 단자가 있는 벽 콘센트 (직접 촬영)"
+   ],
+   [
+    "https://raw.githubusercontent.com/tjddlr815/infohive-images/0c274bbb1dff60b01e8edda9c8be9db0eef64ed6/own/ep689.jpg",
+    "분전반 아래로 모이는 녹색 접지선 (직접 촬영)"
+   ]
+  ]
+ },
+ "power-strip-fire-causes": {
+  "ins": [
+   [
+    "https://raw.githubusercontent.com/tjddlr815/infohive-images/0c274bbb1dff60b01e8edda9c8be9db0eef64ed6/own/ep110.jpg",
+    "플러그마다 이름표를 붙인 개별 스위치 멀티탭 (직접 촬영)"
+   ]
+  ]
+ },
+ "breaker-capacity-calculation": {
+  "ins": [
+   [
+    "https://raw.githubusercontent.com/tjddlr815/infohive-images/0c274bbb1dff60b01e8edda9c8be9db0eef64ed6/own/ep764.jpg",
+    "20A·30A 표시가 보이는 차단기 (직접 촬영)"
+   ],
+   [
+    "https://raw.githubusercontent.com/tjddlr815/infohive-images/0c274bbb1dff60b01e8edda9c8be9db0eef64ed6/own/ep304.jpg",
+    "같은 용량으로 나란히 단 분기 차단기 (직접 촬영)"
+   ]
+  ]
+ },
+ "breaker-replacement-cost": {
+  "rep": {
+   "1": [
+    "https://raw.githubusercontent.com/tjddlr815/infohive-images/0c274bbb1dff60b01e8edda9c8be9db0eef64ed6/own/ep413.jpg",
+    "아파트 세대 분전반 (직접 촬영)"
+   ],
+   "2": [
+    "https://raw.githubusercontent.com/tjddlr815/infohive-images/0c274bbb1dff60b01e8edda9c8be9db0eef64ed6/own/ep852.jpg",
+    "오래되어 녹이 슨 차단기 (직접 촬영)"
+   ],
+   "3": [
+    "https://raw.githubusercontent.com/tjddlr815/infohive-images/0c274bbb1dff60b01e8edda9c8be9db0eef64ed6/own/ep836.jpg",
+    "메인 차단기 아래 분기 차단기를 단 분전반 (직접 촬영)"
+   ]
+  }
+ },
+ "electrical-leakage-inspection": {
+  "rep": {
+   "0": [
+    "https://raw.githubusercontent.com/tjddlr815/infohive-images/0c274bbb1dff60b01e8edda9c8be9db0eef64ed6/own/ep893.jpg",
+    "분전반에서 테스터로 전압을 확인하는 모습 (직접 촬영)"
+   ],
+   "3": [
+    "https://raw.githubusercontent.com/tjddlr815/infohive-images/0c274bbb1dff60b01e8edda9c8be9db0eef64ed6/own/ep631.jpg",
+    "회로를 하나씩 테스터로 확인하는 모습 (직접 촬영)"
+   ]
+  }
+ },
+ "panel-replacement-timing": {
+  "ins": [
+   [
+    "https://raw.githubusercontent.com/tjddlr815/infohive-images/0c274bbb1dff60b01e8edda9c8be9db0eef64ed6/own/ep666.jpg",
+    "배선이 얽힌 오래된 분전반 (직접 촬영)"
+   ],
+   [
+    "https://raw.githubusercontent.com/tjddlr815/infohive-images/0c274bbb1dff60b01e8edda9c8be9db0eef64ed6/own/ep696.jpg",
+    "회로 이름표와 보호 커버를 갖춘 분전반 (직접 촬영)"
+   ]
+  ]
+ },
+ "fluorescent-to-led-replacement": {
+  "ins": [
+   [
+    "https://raw.githubusercontent.com/tjddlr815/infohive-images/0c274bbb1dff60b01e8edda9c8be9db0eef64ed6/own/ep398.jpg",
+    "형광등 대신 붙이는 LED 모듈 (직접 촬영)"
+   ],
+   [
+    "https://raw.githubusercontent.com/tjddlr815/infohive-images/0c274bbb1dff60b01e8edda9c8be9db0eef64ed6/own/ep862.jpg",
+    "LED 평판등을 단 천장 (직접 촬영)"
+   ]
+  ]
+ },
+ "outlet-replacement-steps": {
+  "ins": [
+   [
+    "https://raw.githubusercontent.com/tjddlr815/infohive-images/0c274bbb1dff60b01e8edda9c8be9db0eef64ed6/own/ep328.jpg",
+    "벽 박스에서 꺼낸 전선과 새 콘센트 (직접 촬영)"
+   ],
+   [
+    "https://raw.githubusercontent.com/tjddlr815/infohive-images/0c274bbb1dff60b01e8edda9c8be9db0eef64ed6/own/ep786.jpg",
+    "콘센트 몸체 뒷면 (직접 촬영)"
+   ]
+  ]
+ },
+ "electricity-progressive-rate": {
+  "rep": {
+   "2": [
+    "https://raw.githubusercontent.com/tjddlr815/infohive-images/0c274bbb1dff60b01e8edda9c8be9db0eef64ed6/own/ep761.jpg",
+    "여러 세대의 전력량계 (직접 촬영)"
+   ],
+   "3": [
+    "https://raw.githubusercontent.com/tjddlr815/infohive-images/0c274bbb1dff60b01e8edda9c8be9db0eef64ed6/own/ep896.jpg",
+    "전력량계 숫자 표시 (직접 촬영)"
+   ]
+  }
+ },
+ "water-pipe-heating-cable": {
+  "rep": {
+   "3": [
+    "https://raw.githubusercontent.com/tjddlr815/infohive-images/0c274bbb1dff60b01e8edda9c8be9db0eef64ed6/own/ep634.jpg",
+    "동파방지 열선 온도조절기 (직접 촬영)"
+   ]
+  }
+ },
+ "heating-bill-saving-tips": {
+  "rep": {
+   "1": [
+    "https://raw.githubusercontent.com/tjddlr815/infohive-images/0c274bbb1dff60b01e8edda9c8be9db0eef64ed6/own/ep540.jpg",
+    "방마다 설정하는 난방 온도조절기 (직접 촬영)"
+   ]
+  }
+ },
+ "boiler-no-hot-water": {
+  "ins": [
+   [
+    "https://raw.githubusercontent.com/tjddlr815/infohive-images/0c274bbb1dff60b01e8edda9c8be9db0eef64ed6/own/ep427.jpg",
+    "천장 아래 설치된 가스보일러와 배기통 (직접 촬영)"
+   ]
+  ]
+ }
+}
